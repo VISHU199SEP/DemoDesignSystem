@@ -1,0 +1,33 @@
+{
+  "name": "demo-design-system",
+  "version": "0.1.0",
+  "description": "Demo design system. MainButton component generated from Figma.",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "demo": "open demo.html"
+  },
+  "peerDependencies": {
+    "react": ">=17",
+    "react-dom": ">=17"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "typescript": "^5.3.0"
+  },
+  "keywords": [
+    "design-system",
+    "react",
+    "figma",
+    "button"
+  ],
+  "license": "MIT"
+}

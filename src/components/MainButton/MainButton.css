@@ -1,0 +1,43 @@
+.ds-main-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 39px 128px;
+  border: 0;
+  cursor: pointer;
+  border-radius: var(--radius-lg, 20px);
+  background-color: var(--color-bg-primary, #1f3a5f);
+  color: var(--color-text-inverse, #ffffff);
+  font-family: var(--font-family-base, "Inter", sans-serif);
+  font-weight: var(--font-weight-regular, 400);
+  font-size: var(--font-size-body-lg, 18px);
+  line-height: var(--line-height-body-lg, 28px);
+  letter-spacing: 0;
+  white-space: nowrap;
+  transition: background-color 120ms ease-out;
+}
+
+.ds-main-button:hover,
+.ds-main-button[data-state="hover"] {
+  background-color: var(--color-bg-primary-hover, #2b4f8e);
+}
+
+.ds-main-button[data-state="selected"] {
+  background-color: var(--color-bg-primary-selected, #162b47);
+}
+
+.ds-main-button:focus-visible {
+  outline: 2px solid var(--color-bg-primary-hover, #2b4f8e);
+  outline-offset: 2px;
+}
+
+.ds-main-button:active,
+.ds-main-button[data-state="pressed"] {
+  background-color: var(--color-bg-primary-pressed, #0e1d30);
+}
+
+.ds-main-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

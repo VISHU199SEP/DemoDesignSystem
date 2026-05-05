@@ -1,0 +1,20 @@
+/* Design tokens — sourced from Figma node 23:2 (Main_Button) */
+:root {
+  /* Color — background */
+  --color-bg-primary: #1f3a5f;
+  --color-bg-primary-hover: #2b4f8e;
+  --color-bg-primary-selected: #162b47;
+  --color-bg-primary-pressed: #0e1d30;
+
+  /* Color — text */
+  --color-text-inverse: #ffffff;
+
+  /* Radius */
+  --radius-lg: 20px;
+
+  /* Typography — Body/lg */
+  --font-family-base: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-size-body-lg: 18px;
+  --line-height-body-lg: 28px;
+  --font-weight-regular: 400;
+}

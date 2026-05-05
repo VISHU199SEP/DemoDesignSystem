@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>MainButton — Demo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/tokens.css" />
+    <link rel="stylesheet" href="src/components/MainButton/MainButton.css" />
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+        background: #f6f7f9;
+        padding: 48px;
+        margin: 0;
+      }
+      h1 { font-size: 20px; margin: 0 0 24px; color: #111; }
+      .row { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+      figcaption { color: #555; font-size: 13px; margin-top: 8px; text-align: center; }
+      figure { margin: 0; display: flex; flex-direction: column; align-items: center; }
+    </style>
+  </head>
+  <body>
+    <h1>MainButton — states (Figma node 23:2)</h1>
+    <div class="row">
+      <figure>
+        <button class="ds-main-button" data-state="default">Button Text</button>
+        <figcaption>Default</figcaption>
+      </figure>
+      <figure>
+        <button class="ds-main-button" data-state="hover">Button Text</button>
+        <figcaption>Hover</figcaption>
+      </figure>
+      <figure>
+        <button class="ds-main-button" data-state="selected">Button Text</button>
+        <figcaption>Selected</figcaption>
+      </figure>
+      <figure>
+        <button class="ds-main-button" data-state="pressed">Button Text</button>
+        <figcaption>Pressed</figcaption>
+      </figure>
+    </div>
+  </body>
+</html>
